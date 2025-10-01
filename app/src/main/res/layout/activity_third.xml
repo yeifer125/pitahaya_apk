@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Nombre -->
+        <TextView
+            android:id="@+id/tvNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <!-- Descripción -->
+        <TextView
+            android:id="@+id/tvDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descripción"
+            android:textSize="16sp"
+            android:paddingBottom="12dp" />
+
+        <!-- Fotos en carrusel horizontal -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvFotos"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:orientation="horizontal"
+            android:overScrollMode="never" />
+
+        <!-- Botón agregar foto -->
+        <Button
+            android:id="@+id/btnAgregarFoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agregar Foto"
+            android:layout_marginTop="8dp" />
+
+        <!-- Sección de Notas -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notas:"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:paddingBottom="4dp" />
+
+        <!-- Contenedor dinámico de notas -->
+        <LinearLayout
+            android:id="@+id/llNotas"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Campo para nueva nota -->
+        <EditText
+            android:id="@+id/etNuevaNota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Escribe una nueva nota"
+            android:layout_marginTop="12dp"
+            android:inputType="textMultiLine"
+            android:minLines="2" />
+
+        <!-- Botón para agregar nota -->
+        <Button
+            android:id="@+id/btnAgregarNota"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agregar Nota"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>
